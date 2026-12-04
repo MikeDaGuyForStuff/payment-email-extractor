@@ -2,6 +2,8 @@
 
 Turns client payment emails into a table of payments (`extract_payments.py`), then checks each payment against the client's verified account on file before release (`check_payments.py` with the Great Expectations contract in `payment_contract.json`).
 
+The presentation of the results, focused on the 17 likely-fraud emails, is in [PRESENTATION.md](PRESENTATION.md).
+
 ## Which payments are held, and why
 
 A payment is **ready** only if it passes every rule. Otherwise it is **held**. `hold_category` gives the most serious rule it failed, and `reason` lists every failed rule, most serious first, with the actual values:
